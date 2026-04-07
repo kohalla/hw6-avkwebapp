@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("akvwebapp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4373a09dd9ab3b51e0ef679c40df063dd9136138")]
 [assembly: System.Reflection.AssemblyProductAttribute("akvwebapp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("akvwebapp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

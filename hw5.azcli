@@ -1,0 +1,12 @@
+//configure the local git deployment
+az webapp deployment user set --user-name "kmohalla" --password "S3cur3Passw0rd!" --subscription "Azure for Students"
+
+//testing azure cli installation
+az --version
+
+//create app service plan
+az appservice plan create --name myAppServicePlan --resource-group Hw5RG --sku FREE
+
+//create web app
+az webapp create --resource-group "Hw5RG" --plan "myAppServicePlan" --name "myHW5WebAppunique" --deployment-local-git
+az webapp config appsettings set -g Hw5RG --name "myHW5WebAppunique" --settings deployment_branch=main
